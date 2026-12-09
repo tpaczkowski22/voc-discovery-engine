@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+google-play-scraper
+scikit-learn
+google-genai
+python-dotenv
+pyarrow
